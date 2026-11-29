@@ -102,6 +102,8 @@ Welcome To My Homelab 3.0!</br>
 | 59 | Put Every Docker VM on Automatic Container Updates (AI-Assisted) | 11/2026 |
 | 60 | Added a Read-Only Backup Configuration Audit and Safely Removed Backups of Deleted VMs from PBS (AI-Assisted) | 11/2026 |
 | 61 | Made Sure Alerts Still Reach Discord When Something Goes Wrong: Capped Long Output That Discord Would Reject (AI-Assisted) | 11/2026 |
+| 62 | Expanded Uptime Kuma Monitoring (SSO Directory, DNS Resolution, Windows Servers, Internet and Gateway), Switched Key Apps to Real Health Checks, and Made Sure Every Monitor Alerts (AI-Assisted) | 11/2026 |
+| 63 | Added Dead-Man's-Switch Monitoring: an Outside Service Watches Uptime Kuma Itself, and Heartbeats Alert if Scheduled Automation Stops Running (AI-Assisted) | 11/2026 |
 
 ---
 
