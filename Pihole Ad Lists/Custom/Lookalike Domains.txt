@@ -1,6 +1,6 @@
 # Title: Lookalike Domains (typosquats of commonly phished brands)
-# Generated: 2026-11-25 by generate_lookalikes.py
-# Brands: 34  Checked: 2151  Registered (listed): 1444
+# Generated: 2026-12-02 by generate_lookalikes.py
+# Brands: 34  Checked: 2151  Registered (listed): 1439
 # Re-run the script to refresh; registered lookalikes change over time.
 0ffice.com
 1cloud.com
@@ -53,6 +53,7 @@ adobee.com
 adoobe.com
 ajazon.com
 akazon.com
+almart.com
 am-azon.com
 am4zon.com
 ama-zon.com
@@ -152,6 +153,7 @@ bankofamercia.com
 bankofameria.com
 bankofameriac.com
 bankofameric.com
+bankofamerica-account.com
 bankofamerica-help.com
 bankofamerica-login.com
 bankofamerica-secure.com
@@ -255,7 +257,6 @@ cloudflare-login.com
 cloudflare-secure.com
 cloudflare-support.com
 cloudflare-verify.com
-cloudflaree.com
 cloudflarr.com
 cloudflarre.com
 cloudflarw.com
@@ -440,6 +441,7 @@ dropboxx.com
 dropboz.com
 dropbpx.com
 dropbx.com
+dropbxo.com
 drophox.com
 dropnox.com
 dropobx.com
@@ -455,7 +457,6 @@ duscord.com
 dynology.com
 e-bay.com
 ealmart.com
-eb4y.com
 ebaay.com
 ebay-help.com
 ebay-login.com
@@ -469,7 +470,6 @@ ellsfargo.com
 etflix.com
 ewllsfargo.com
 f3dex.com
-fa-cebook.com
 faacebook.com
 fac-ebook.com
 fac3book.com
@@ -907,7 +907,6 @@ netlfix.com
 netlix.com
 netrlix.com
 nettflix.com
-neyflix.com
 nicrosoft.com
 nistagram.com
 nnetflix.com
@@ -990,6 +989,7 @@ outloo.com
 outlooi.com
 outlooj.com
 outlook-account.com
+outlook-help.com
 outlook-login.com
 outlook-secure.com
 outlook-support.com
@@ -1048,7 +1048,6 @@ pqypal.com
 psotify.com
 psypal.com
 putlook.com
-pyapal.com
 pypal.com
 pzypal.com
 qalmart.com
@@ -1063,7 +1062,6 @@ railscale.com
 rdopbox.com
 ri-ng.com
 riing.com
-rin-g.com
 ring-login.com
 ring-secure.com
 ring-support.com
@@ -1077,7 +1075,6 @@ salmart.com
 seampowered.com
 secure-adobe.com
 secure-amazon.com
-secure-apple.com
 secure-bankofamerica.com
 secure-chase.com
 secure-coinbase.com
@@ -1164,7 +1161,6 @@ steamcommuity.com
 steamcommumity.com
 steamcommuniity.com
 steamcommuniry.com
-steamcommunity-account.com
 steamcommunityy.com
 steamcommuniyt.com
 steamcommunlty.com
@@ -1237,7 +1233,6 @@ support-linkedin.com
 support-microsoft.com
 support-netflix.com
 support-office.com
-support-outlook.com
 support-ring.com
 support-spotify.com
 support-steampowered.com
