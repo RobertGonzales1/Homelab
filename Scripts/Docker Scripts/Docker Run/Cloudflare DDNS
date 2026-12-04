@@ -1,5 +1,35 @@
+# Cloudflare DDNS updater: favonia/cloudflare-ddns
+# https://github.com/favonia/cloudflare-ddns
+#
+# Keeps a Cloudflare A record pointed at the home public IP. Replaces
+# oznu/cloudflare-ddns, which is archived and no longer maintained.
+#
+# Before you run it:
+# - CLOUDFLARE_API_TOKEN: a Cloudflare API token with "Zone - DNS - Edit" for the zone.
+#   Never commit the real token. Paste it only on the server.
+# - DOMAINS: the record(s) to keep updated. Point other names at it with a CNAME.
+# - UPTIMEKUMA (optional): an Uptime Kuma push monitor URL, without the "?status=..."
+#   part. The updater pings it after every check, so Kuma alerts if the updater stops.
+#   Delete that line if you don't use Uptime Kuma.
+# - Runs as a normal user, read-only, with no Linux capabilities.
+
 sudo docker run -d \
-  -e API_KEY=xxxxxxx \
-  -e ZONE=example.com \
+  --name cloudflare-ddns \
   --restart=always \
-  oznu/cloudflare-ddns
+  --network host \
+  --user 1000:1000 \
+  --read-only \
+  --cap-drop all \
+  --security-opt no-new-privileges:true \
+  -e CLOUDFLARE_API_TOKEN=YOUR_CLOUDFLARE_API_TOKEN \
+  -e DOMAINS=example.com \
+  -e PROXIED=false \
+  -e IP6_PROVIDER=none \
+  -e UPDATE_CRON="@every 5m" \
+  -e TZ=America/Los_Angeles \
+  -e UPTIMEKUMA=https://your-uptime-kuma/api/push/YOUR_PUSH_TOKEN \
+  favonia/cloudflare-ddns:1
+
+# Check it worked: it should say "Detected IPv4 address" and "already up to date"
+# (or that it updated the record).
+sudo docker logs cloudflare-ddns
